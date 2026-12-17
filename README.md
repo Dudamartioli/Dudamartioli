@@ -70,6 +70,7 @@ Estou aprofundando meus conhecimentos em **desenvolvimento web** e **bancos de d
 
 ## 📚 Outros projetos acadêmicos
 
+- [Hurricanes - site](https://github.com/Dudamartioli/hurricanes-website.git)
 - [Biblioteca Fácil — 3º bimestre](https://github.com/Dudamartioli/Maria-Eduarda-Martioli_3bim_Biblioteca-Facil)
 - [Catálogo de Doces — 2º bimestre](https://github.com/Dudamartioli/Maria-Eduarda-Martioli_2bim_Catalogo-de-doces)
 
